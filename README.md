@@ -75,8 +75,8 @@ If your AI is connected to your email, WhatsApp, Telegram, Slack, Teams or other
 
 ## Créditos · Credits
 
-Creado por **Jorge Ávila** junto con **Claude** (Anthropic) y **Google AI**.
-*Created by **Jorge Ávila** together with **Claude** (Anthropic) and **Google AI**.*
+Creado por **Jorge Ávila**, CEO de [Signos](https://signos.io), junto con **Claude** (Anthropic) y **Google AI**.
+*Created by **Jorge Ávila**, CEO of [Signos](https://signos.io), together with **Claude** (Anthropic) and **Google AI**.*
 
 v1: idea de Jorge y primeras versiones con Google AI (cercana y profesional).
 v2: versión mejorada con Claude: escalas neutras, evidencia y nivel de confianza obligatorios, contexto de dispositivo, nuevos rasgos, advertencias y análisis opcional de fuentes conectadas (correo y mensajería) separando lo escrito por la persona de lo redactado con IA, muestreo por días distintos y detección del dispositivo.
